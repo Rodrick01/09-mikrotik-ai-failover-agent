@@ -41,7 +41,7 @@ make deploy-lab
 Asegurate de que el router tiene el usuario listo y la API expuesta:
 ```routeros
 # Crear usuario exclusivo para el agente
-/user add name=ai_agent password=modo_cientifico group=full
+/user add name=ai_agent password=tu_password_fuerte group=full
 
 # Habilitar REST API
 /ip service enable www
@@ -63,7 +63,7 @@ Asegurate de que el router tiene el usuario listo y la API expuesta:
 ```routeros
 /container envs add name=ai_envs key=MIKROTIK_IP value="192.168.88.1"
 /container envs add name=ai_envs key=MIKROTIK_USER value="ai_agent"
-/container envs add name=ai_envs key=MIKROTIK_PASS value="modo_cientifico"
+/container envs add name=ai_envs key=MIKROTIK_PASS value="tu_password_fuerte"
 /container envs add name=ai_envs key=GATEWAY_URL value="http://<TU_IP_DEL_GATEWAY>:8080/api/v1/consensus"
 ```
 
